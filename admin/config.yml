@@ -21,7 +21,7 @@ collections:
             widget: "list"
             fields:
               - { name: "en-heading", label: "name", widget: "string" }
-              - { name: "en-date", label: "Date", widget: "date and optionally place" }
+              - { name: "en-date", label: "Date", widget: "string" }
               - { name: "en-description", label: "description", widget: "text" }
               - { name: "en-details-heading-1", label: "title 1", widget: "string", required: false }
               - { name: "en-details-text-1", label: "Text 1", widget: "text", required: false }
