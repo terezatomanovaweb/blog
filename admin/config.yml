@@ -2,7 +2,7 @@ backend:
   name: github
   repo: terezatomanovaweb/blog
   branch: main
-  base_url: https://sveltia-cms-additions.terezatomanovaweb.workers.dev
+  base_url: https://sveltia-cms-auth.terezatomanovaweb.workers.dev/
 
 media_folder: "images"
 public_folder: "/images"
